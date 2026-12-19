@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="utf-8" />
+    <title>Активності</title>
+    <style>
+      body {
+        font-family: sans-serif;
+        max-width: 700px;
+        margin: 40px auto;
+      }
+      td,
+      th {
+        padding: 6px 12px;
+        border-bottom: 1px solid #ddd;
+        text-align: left;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Активності</h1>
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Назва</th>
+          <th>Ціна за заняття</th>
+          <th>Кількість разів на тиждень</th>
+          <th></th>
+        </tr>
+      </thead>
+      <tbody id="activities"></tbody>
+    </table>
+
+    <script>
+      // 1. Взяти список книжок з API і показати в таблиці
+      async function loadActivities() {
+        const response = await fetch("/api/activities");
+        const activities = await response.json();
+        let html = "";
+        for (const activity of activities) {
+          html += `<tr><td>${activity.id}</td><td>${activity.name}</td><td>${activity.price_uah}</td><td>${activity.days_per_week}</td></tr>`;
+        }
+        document.getElementById("activities").innerHTML = html;
+      }
+
+      loadActivities();
+    </script>
+  </body>
+</html>

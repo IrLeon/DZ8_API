@@ -1,0 +1,140 @@
+2026-12-19 21:19:55,980 | INFO | 127.0.0.1:58809 - "GET / HTTP/1.1" 404 
+2026-12-19 21:19:56,035 | INFO | 127.0.0.1:58810 - "GET /favicon.ico HTTP/1.1" 404 
+2026-12-19 21:20:06,352 | INFO | 127.0.0.1:58812 - "GET /docs HTTP/1.1" 200 
+2026-12-19 21:20:06,491 | INFO | 127.0.0.1:58812 - "GET /openapi.json HTTP/1.1" 200 
+2026-12-19 21:21:47,012 | INFO | 127.0.0.1:63228 - "GET /docs HTTP/1.1" 200 
+2026-12-19 21:21:47,131 | INFO | 127.0.0.1:63228 - "GET /openapi.json HTTP/1.1" 200 
+2026-12-19 21:22:10,545 | INFO | 127.0.0.1:64206 - "GET /docs HTTP/1.1" 200 
+2026-12-19 21:22:10,650 | INFO | 127.0.0.1:64206 - "GET /openapi.json HTTP/1.1" 200 
+2026-12-19 21:34:17,719 | INFO | 127.0.0.1:61599 - "GET /docs HTTP/1.1" 200 
+2026-12-19 21:34:17,827 | INFO | 127.0.0.1:61599 - "GET /openapi.json HTTP/1.1" 200 
+2026-12-19 21:34:32,557 | INFO | 127.0.0.1:61612 - "GET / HTTP/1.1" 404 
+2026-12-19 21:34:32,599 | INFO | 127.0.0.1:61613 - "GET /favicon.ico HTTP/1.1" 404 
+2026-12-19 21:35:04,772 | INFO | 127.0.0.1:62991 - "GET /api/activities HTTP/1.1" 200 
+2026-12-19 21:35:04,820 | INFO | 127.0.0.1:62992 - "GET /favicon.ico HTTP/1.1" 404 
+2026-12-19 21:43:01,384 | INFO | 127.0.0.1:55317 - "GET /docs HTTP/1.1" 200 
+2026-12-19 21:43:01,507 | INFO | 127.0.0.1:55317 - "GET /openapi.json HTTP/1.1" 200 
+2026-12-19 21:43:07,510 | INFO | 127.0.0.1:55330 - "GET /docs HTTP/1.1" 200 
+2026-12-19 21:43:07,601 | INFO | 127.0.0.1:55330 - "GET /openapi.json HTTP/1.1" 200 
+2026-12-19 21:48:16,564 | INFO | 127.0.0.1:61669 - "GET /api/activities HTTP/1.1" 200 
+2026-12-19 21:48:16,586 | INFO | 127.0.0.1:61670 - "GET /favicon.ico HTTP/1.1" 404 
+2026-12-19 21:48:22,049 | INFO | 127.0.0.1:64757 - "GET / HTTP/1.1" 200 
+2026-12-19 21:48:22,096 | INFO | 127.0.0.1:64757 - "GET /api/activities HTTP/1.1" 200 
+2026-12-19 21:51:16,594 | INFO | 127.0.0.1:50710 - "GET / HTTP/1.1" 200 
+2026-12-19 21:51:16,640 | INFO | 127.0.0.1:50710 - "GET /api/activities HTTP/1.1" 200 
+2026-12-19 21:51:52,146 | INFO | 127.0.0.1:64133 - "GET / HTTP/1.1" 200 
+2026-12-19 21:51:52,175 | INFO | 127.0.0.1:64133 - "GET /api/activities HTTP/1.1" 200 
+2026-12-19 21:53:20,639 | INFO | 127.0.0.1:57714 - "GET / HTTP/1.1" 200 
+2026-12-19 21:53:20,674 | INFO | 127.0.0.1:57714 - "GET /api/activities HTTP/1.1" 200 
+2026-12-19 21:57:48,267 | INFO | 127.0.0.1:60715 - "GET / HTTP/1.1" 200 
+2026-12-19 21:57:48,295 | INFO | 127.0.0.1:60715 - "GET /api/activities HTTP/1.1" 200 
+2026-12-19 21:57:54,240 | INFO | 127.0.0.1:60722 - "GET / HTTP/1.1" 200 
+2026-12-19 21:57:54,269 | INFO | 127.0.0.1:60722 - "GET /api/activities HTTP/1.1" 200 
+2026-12-19 21:57:57,795 | INFO | 127.0.0.1:60722 - "GET /docs HTTP/1.1" 200 
+2026-12-19 21:57:57,910 | INFO | 127.0.0.1:60722 - "GET /openapi.json HTTP/1.1" 200 
+2026-12-19 21:58:05,115 | INFO | 127.0.0.1:56981 - "GET /api/activities HTTP/1.1" 200 
+2026-12-19 22:00:41,038 | INFO | 127.0.0.1:61541 - "GET /docs HTTP/1.1" 200 
+2026-12-19 22:00:41,167 | INFO | 127.0.0.1:61541 - "GET /openapi.json HTTP/1.1" 200 
+2026-12-19 22:00:43,901 | INFO | Подивились увесь список активностей 
+2026-12-19 22:00:43,902 | INFO | 127.0.0.1:61541 - "GET /api/activities HTTP/1.1" 200 
+2026-12-19 22:00:50,757 | INFO | 127.0.0.1:61547 - "GET / HTTP/1.1" 200 
+2026-12-19 22:00:50,793 | INFO | Подивились увесь список активностей 
+2026-12-19 22:00:50,794 | INFO | 127.0.0.1:61547 - "GET /api/activities HTTP/1.1" 200 
+2026-12-19 22:00:55,929 | INFO | 127.0.0.1:63090 - "GET / HTTP/1.1" 200 
+2026-12-19 22:00:55,966 | INFO | Подивились увесь список активностей 
+2026-12-19 22:00:55,967 | INFO | 127.0.0.1:63090 - "GET /api/activities HTTP/1.1" 200 
+2026-12-19 22:02:28,396 | INFO | 127.0.0.1:55087 - "GET / HTTP/1.1" 200 
+2026-12-19 22:02:28,437 | INFO | Подивились увесь список активностей 
+2026-12-19 22:02:28,437 | INFO | 127.0.0.1:55087 - "GET /api/activities HTTP/1.1" 200 
+2026-12-19 22:02:55,956 | INFO | 127.0.0.1:54394 - "GET / HTTP/1.1" 200 
+2026-12-19 22:02:55,991 | INFO | Подивились увесь список активностей 
+2026-12-19 22:02:55,993 | INFO | 127.0.0.1:54394 - "GET /api/activities HTTP/1.1" 200 
+2026-12-19 22:05:00,472 | INFO | 127.0.0.1:60558 - "GET / HTTP/1.1" 200 
+2026-12-19 22:05:00,523 | INFO | Подивились увесь список активностей 
+2026-12-19 22:05:00,524 | INFO | 127.0.0.1:60558 - "GET /api/activities HTTP/1.1" 200 
+2026-12-19 22:12:00,728 | INFO | 127.0.0.1:52473 - "GET /docs HTTP/1.1" 200 
+2026-12-19 22:12:00,912 | INFO | 127.0.0.1:52473 - "GET /openapi.json HTTP/1.1" 200 
+2026-12-19 22:12:35,703 | INFO | Додано активність 9: танці 
+2026-12-19 22:12:35,704 | INFO | 127.0.0.1:63243 - "POST /api/activities HTTP/1.1" 201 
+2026-12-19 22:19:20,663 | INFO | 127.0.0.1:64667 - "GET /docs HTTP/1.1" 200 
+2026-12-19 22:19:20,779 | INFO | 127.0.0.1:64667 - "GET /openapi.json HTTP/1.1" 200 
+2026-12-19 22:19:30,764 | INFO | 127.0.0.1:64677 - "GET /api/activities/5 HTTP/1.1" 200 
+2026-12-19 22:20:31,804 | WARNING | Активності з id = 99 не знайдено 
+2026-12-19 22:20:31,805 | INFO | 127.0.0.1:53007 - "GET /api/activities/99 HTTP/1.1" 404 
+2026-12-19 22:22:10,494 | INFO | Подивились увесь список активностей 
+2026-12-19 22:22:10,494 | INFO | 127.0.0.1:61213 - "GET /api/activities HTTP/1.1" 200 
+2026-12-19 22:24:30,053 | INFO | Додано активність 10: Танці 
+2026-12-19 22:24:30,054 | INFO | 127.0.0.1:50971 - "POST /api/activities HTTP/1.1" 201 
+2026-12-19 22:30:13,226 | INFO | 127.0.0.1:58265 - "GET /docs HTTP/1.1" 200 
+2026-12-19 22:30:13,357 | INFO | 127.0.0.1:58265 - "GET /openapi.json HTTP/1.1" 200 
+2026-12-19 22:31:05,609 | INFO | Змінено книжку 7 
+2026-12-19 22:31:05,610 | INFO | 127.0.0.1:53922 - "PUT /api/activities/7 HTTP/1.1" 200 
+2026-12-19 22:31:46,360 | INFO | 127.0.0.1:52313 - "GET / HTTP/1.1" 200 
+2026-12-19 22:31:46,396 | INFO | Подивились увесь список активностей 
+2026-12-19 22:31:46,397 | INFO | 127.0.0.1:52313 - "GET /api/activities HTTP/1.1" 200 
+2026-12-19 22:36:41,242 | INFO | 127.0.0.1:56883 - "GET /docs HTTP/1.1" 200 
+2026-12-19 22:36:41,509 | INFO | 127.0.0.1:56883 - "GET /openapi.json HTTP/1.1" 200 
+2026-12-19 22:37:11,607 | ERROR | Помилка бази даних 
+Traceback (most recent call last):
+  File "D:\IR\UNITAR 09.2026\Python_lessons\Lesson8\DZ8\activities_api\main.py", line 51, in get_db
+    yield db
+  File "D:\IR\UNITAR 09.2026\Python_lessons\Lesson8\DZ8\activities_api\.venv\Lib\site-packages\fastapi\concurrency.py", line 47, in contextmanager_in_threadpool
+    yield value
+  File "D:\IR\UNITAR 09.2026\Python_lessons\Lesson8\DZ8\activities_api\.venv\Lib\site-packages\fastapi\routing.py", line 165, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "D:\IR\UNITAR 09.2026\Python_lessons\Lesson8\DZ8\activities_api\.venv\Lib\site-packages\fastapi\routing.py", line 769, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "D:\IR\UNITAR 09.2026\Python_lessons\Lesson8\DZ8\activities_api\.venv\Lib\site-packages\fastapi\routing.py", line 390, in run_endpoint_function
+    return await run_in_threadpool(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+        _run_sync_endpoint, function=dependant.call, arguments=values
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\IR\UNITAR 09.2026\Python_lessons\Lesson8\DZ8\activities_api\.venv\Lib\site-packages\starlette\concurrency.py", line 34, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\IR\UNITAR 09.2026\Python_lessons\Lesson8\DZ8\activities_api\.venv\Lib\site-packages\anyio\to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        func, args, abandon_on_cancel=abandon_on_cancel, limiter=limiter
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\IR\UNITAR 09.2026\Python_lessons\Lesson8\DZ8\activities_api\.venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 2779, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "D:\IR\UNITAR 09.2026\Python_lessons\Lesson8\DZ8\activities_api\.venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 1124, in run
+    result = context.run(func, *args)
+  File "D:\IR\UNITAR 09.2026\Python_lessons\Lesson8\DZ8\activities_api\.venv\Lib\site-packages\fastapi\telemetry\_api.py", line 251, in _run_sync_endpoint
+    return function(**arguments)
+  File "D:\IR\UNITAR 09.2026\Python_lessons\Lesson8\DZ8\activities_api\main.py", line 139, in delete_activity
+    db.execute(
+    ~~~~~~~~~~^
+        "DELETE FROM activities WHERE id = ?",(activity_id, activity.name)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+sqlite3.ProgrammingError: Incorrect number of bindings supplied. The current statement uses 1, and there are 2 supplied.
+2026-12-19 22:37:11,617 | INFO | 127.0.0.1:60485 - "DELETE /api/activities/5 HTTP/1.1" 500 
+2026-12-19 22:38:02,706 | INFO | Видалено активність id = 5: теквандо 
+2026-12-19 22:38:02,707 | INFO | 127.0.0.1:55393 - "DELETE /api/activities/5 HTTP/1.1" 204 
+2026-12-19 22:57:25,749 | INFO | 127.0.0.1:50352 - "GET /docs HTTP/1.1" 200 
+2026-12-19 22:57:25,903 | INFO | 127.0.0.1:50352 - "GET /openapi.json HTTP/1.1" 200 
+2026-12-19 22:57:48,964 | INFO | Ціна 1 активності змінена на 155 
+2026-12-19 22:57:48,965 | INFO | 127.0.0.1:50499 - "PATCH /api/activities/1/price?new_price=155 HTTP/1.1" 200 
+2026-12-19 22:58:21,084 | INFO | 127.0.0.1:51716 - "GET / HTTP/1.1" 200 
+2026-12-19 22:58:21,124 | INFO | Подивились увесь список активностей 
+2026-12-19 22:58:21,125 | INFO | 127.0.0.1:51716 - "GET /api/activities HTTP/1.1" 200 
+2026-12-19 23:32:42,721 | WARNING | Активності з id = 100 не знайдено 
+2026-12-19 23:32:42,722 | INFO | 127.0.0.1:58413 - "GET /api/activities/100 HTTP/1.1" 404 
+2026-12-19 23:36:22,582 | INFO | 127.0.0.1:57341 - "GET / HTTP/1.1" 200 
+2026-12-19 23:36:22,617 | INFO | Подивились увесь список активностей 
+2026-12-19 23:36:22,618 | INFO | 127.0.0.1:57341 - "GET /api/activities HTTP/1.1" 200 
+2026-12-19 23:36:31,528 | WARNING | Некоректна ціна -155 для активності id = 1 
+2026-12-19 23:36:31,529 | INFO | 127.0.0.1:57347 - "PATCH /api/activities/1/price?new_price=-155 HTTP/1.1" 400 
